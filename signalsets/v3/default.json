@@ -868,7 +868,14 @@
 { "hdr": "744", "dbg": true, "cmd": {"22": "1DA7"}, "freq": 30,
   "signals": [
     {"id": "SKODA_CHG_OUT_V",         "path": "Battery", "fmt": { "len": 8,  "max": 255,               "unit": "volts" }, "name": "Charger output voltage"},
-    {"id": "SKODA_OBC_HIGH_V_OUTPUT", "path": "Battery", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "volts" }, "name": "High voltage output"}
+    {"id": "SKODA_OBC_HIGH_V_OUTPUT", "path": "Battery", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "volts" }, "name": "High voltage output"},
+    {"id": "SKODA_AC_CHARGING", "path": "Battery", "name": "AC charging", "suggestedMetric": "isCharging", "fmt": {"len": 8, "map": {
+          "0": { "description": "Not charging", "value": "NOT_CHARGING" },
+          "1": { "description": "Charging",     "value": "CHARGING" },
+          "2": { "description": "Charging",     "value": "CHARGING" },
+          "3": { "description": "Charging",     "value": "CHARGING" }
+        }}
+    }
   ]},
 { "hdr": "744", "dbg": true, "cmd": {"22": "1DA8"}, "freq": 0.25,
   "signals": [
@@ -954,12 +961,14 @@
   ]},
 { "hdr": "744", "rax": "7AE", "fcm1": true, "din": "03", "dbg": true, "cmd": {"22": "1DD0"}, "freq": 1,
   "signals": [
-    {"id": "SKODA_CHRGR_SOC_DISP",        "path": "Battery", "fmt": { "len": 8, "max": 100, "div": 2, "unit": "percent" }, "name": "HV battery state of charge display"},
-    {"id": "SKODA_E_TRON_CHRGR_SOC_DISP", "path": "Battery", "fmt": { "len": 8, "max": 100, "div": 2, "unit": "percent" }, "name": "HV battery state of charge display", "suggestedMetric": "stateOfCharge"}
+    {"id": "SKODA_CHRGR_SOC_DISP",        "path": "Battery", "fmt": { "len": 8,  "max": 100, "div": 2,  "unit": "percent" }, "name": "HV battery state of charge display"},
+    {"id": "SKODA_CHRGR_SOC_DISP_J12",    "path": "Battery", "fmt": { "len": 16, "max": 100, "div": 10, "unit": "percent" }, "name": "HV battery state of charge display"},
+    {"id": "SKODA_E_TRON_CHRGR_SOC_DISP", "path": "Battery", "fmt": { "len": 8,  "max": 100, "div": 2,  "unit": "percent" }, "name": "HV battery state of charge display", "suggestedMetric": "stateOfCharge"}
   ]},
 { "hdr": "744", "rax": "7AE", "fcm1": true, "din": "03", "dbg": true, "cmd": {"22": "1DD3"}, "freq": 1,
   "signals": [
-    {"id": "SKODA_CHRGR_CHG_PWR_MAX", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Maximum charge power"}
+    {"id": "SKODA_CHRGR_CHG_PWR_MAX",        "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "watts"   }, "name": "Maximum charge power"},
+    {"id": "SKODA_E_TRON_CHRGR_CHG_PWR_MAX", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Maximum charge power"}
   ]},
 { "hdr": "744", "rax": "7AE", "fcm1": true, "dbg": true, "cmd": {"22": "1DDA"}, "freq": 1,
   "signals": [
@@ -1021,7 +1030,7 @@
   "signals": [
     {"id": "SKODA_FRONT_LEFT_DEFL_T",   "path": "Engine",  "fmt": { "len": 8,  "max": 84.915,                 "mul": 0.333,                          "unit": "celsius" }, "name": "Temperature, front left deflector"},
     {"id": "SKODA_CLIMATE_FR_L_DEFL_T", "path": "Engine",  "fmt": { "len": 8,  "max": 84.915,                               "div": 3,                "unit": "celsius" }, "name": "Front left deflector temperature"},
-    {"id": "SKODA_HVAC_FL_VENT_T",      "path": "Climate", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8,               "div": 10, "sign": true, "unit": "celsius" }, "name": "Front left vent temperature"}
+    {"id": "SKODA_FL_DEFL_T",           "path": "Climate", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8,               "div": 10, "sign": true, "unit": "celsius" }, "name": "Temperature, front left deflector"}
   ]},
 { "hdr": "746", "rax": "7B0", "fcm1": true, "dbg": true, "cmd": {"22": "260D"}, "freq": 1,
   "signals": [
@@ -7021,7 +7030,8 @@
   ]},
 { "hdr": "7E5", "rax": "7ED", "din": "03", "dbg": true, "cmd": {"22": "1802"}, "freq": 0.25,
   "signals": [
-    {"id": "SKODA_BMS_I", "path": "Battery", "fmt": { "len": 16, "max": 166269, "min": -1500, "mul": 2.56, "add": -1500, "nullmin": -1500, "unit": "amps" }, "name": "HV battery current", "suggestedMetric": "tractionBatteryCurrent"}
+    {"id": "SKODA_BMS_I",        "path": "Battery", "fmt": { "len": 24, "max": 166272, "min": -1500,              "div": 100, "add": -1500, "nullmin": -1500, "unit": "amps" }, "name": "HV battery current", "suggestedMetric": "tractionBatteryCurrent"},
+    {"id": "SKODA_E_TRON_BMS_I", "path": "Battery", "fmt": { "len": 16, "max": 166269, "min": -1500, "mul": 2.56,             "add": -1500, "nullmin": -1500, "unit": "amps" }, "name": "HV battery current", "suggestedMetric": "tractionBatteryCurrent"}
   ]},
 { "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "180A"}, "freq": 1,
   "signals": [
@@ -7879,9 +7889,9 @@
     {"id": "SKODA_HVBAT_SOH_J12",    "path": "Battery", "fmt": { "len": 16, "max": 100,                                  "div": 10, "add": -1369.5,   "nullmin": 0,                  "unit": "percent" }, "name": "HV battery health", "suggestedMetric": "stateOfHealth"},
     {"id": "SKODA_E_TRON_HVBAT_SOH", "path": "Battery", "fmt": { "len": 16, "max": 6524, "min": -1798.574, "mul": 0.127,            "add": -1798.574,               "nullmax": 6524, "unit": "percent" }, "name": "HV battery health", "suggestedMetric": "stateOfHealth"}
   ]},
-{ "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "7448"}, "freq": 1,
+{ "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "7448"}, "freq": 5,
   "signals": [
-    {"id": "SKODA_HVBAT_MODE_0_STANDBY_1_2_3_4_5_6_7", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "High voltage battery mode"}
+    {"id": "SKODA_HVBAT_MODE", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "HV battery mode"}
   ]},
 { "hdr": "7E5", "rax": "7ED", "din": "03", "dbg": true, "cmd": {"22": "80EC"}, "freq": 1,
   "signals": [
@@ -9159,7 +9169,7 @@
 { "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "dbg": true, "cmd": {"22": "7448"}, "freq": 1,
   "signals": [
     {"id": "SKODA_RAPID_CHARGE_PORT", "path": "Battery", "fmt": {"bix": 4, "len": 1, "max": 1, "unit": "noyes" }, "name": "Charging, rapid?"},
-    {"id": "SKODA_AC_CHARGING",       "path": "Battery", "fmt": {"bix": 5, "len": 1, "max": 1, "unit": "noyes" }, "name": "AC charging"},
+    {"id": "SKODA_AC_CHARGING_V2",    "path": "Battery", "fmt": {"bix": 5, "len": 1, "max": 1, "unit": "noyes" }, "name": "AC charging"},
     {"id": "SKODA_DRIVE_MODE", "path": "Battery", "name": "Current gear", "fmt": {"bix": 7, "len": 1, "map": {
           "0": { "description": "Standby", "value": "STANDBY" },
           "1": { "description": "Driving", "value": "DRIVING" }

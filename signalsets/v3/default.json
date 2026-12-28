@@ -265,7 +265,7 @@
   ]},
 { "hdr": "710", "rax": "77A", "fcm1": true, "dbg": true, "cmd": {"22": "028B"}, "freq": 1,
   "signals": [
-    {"id": "SKODA_LV_SYS_I", "path": "Battery", "fmt": { "len": 32, "max": 4291967.2949999999, "min": -3000, "div": 1000, "add": -3000, "unit": "amps" }, "name": "Low-voltage system current"}
+    {"id": "SKODA_LV_SYS_I", "path": "Battery", "fmt": { "len": 32, "max": 4291967.295, "min": -3000, "div": 1000, "add": -3000, "unit": "amps" }, "name": "Low-voltage system current"}
   ]},
 { "hdr": "710", "rax": "77A", "fcm1": true, "dbg": true, "cmd": {"22": "084F"}, "freq": 5,
   "signals": [
@@ -318,10 +318,10 @@
   ]},
 { "hdr": "710", "rax": "77A", "fcm1": true, "dbg": true, "cmd": {"22": "2A09"}, "freq": 1,
   "signals": [
-    {"id": "SKODA_BAT_I",             "path": "Battery", "fmt": { "len": 32, "max": 1000,               "min": -1000,        "div": 1000, "sign": true, "unit": "amps" }, "name": "Battery current"},
-    {"id": "SKODA_SSB_C",             "path": "Battery", "fmt": { "len": 32, "max": 2147483,            "min": -2147483,     "div": 1000, "sign": true, "unit": "amps" }, "name": "Start/stop battery current"},
-    {"id": "SKODA_MQB_BAT_I",         "path": "Battery", "fmt": { "len": 32, "max": 2147483.6469999999, "min": -2147483.648, "div": 1000, "sign": true, "unit": "amps" }, "name": "Battery current"},
-    {"id": "SKODA_E_TRON_TRON_BAT_I", "path": "Battery", "fmt": { "len": 32, "max": 2147483,            "min": -2147483.648, "div": 1000, "sign": true, "unit": "amps" }, "name": "Battery current"}
+    {"id": "SKODA_BAT_I",             "path": "Battery", "fmt": { "len": 32, "max": 1000,        "min": -1000,        "div": 1000, "sign": true, "unit": "amps" }, "name": "Battery current"},
+    {"id": "SKODA_SSB_C",             "path": "Battery", "fmt": { "len": 32, "max": 2147483,     "min": -2147483,     "div": 1000, "sign": true, "unit": "amps" }, "name": "Start/stop battery current"},
+    {"id": "SKODA_MQB_BAT_I",         "path": "Battery", "fmt": { "len": 32, "max": 2147483.647, "min": -2147483.648, "div": 1000, "sign": true, "unit": "amps" }, "name": "Battery current"},
+    {"id": "SKODA_E_TRON_TRON_BAT_I", "path": "Battery", "fmt": { "len": 32, "max": 2147483,     "min": -2147483.648, "div": 1000, "sign": true, "unit": "amps" }, "name": "Battery current"}
   ]},
 { "hdr": "710", "rax": "77A", "dbg": true, "cmd": {"22": "2A0A"}, "freq": 5,
   "signals": [
@@ -2305,7 +2305,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1167"}, "freq": 1,
   "signals": [
-    {"id": "SKODA_BATT_CHG_I", "path": "Battery", "fmt": { "len": 16, "max": 511.984375, "min": -512, "div": 64, "sign": true, "unit": "amps" }, "name": "Battery charge current, motor electronics"}
+    {"id": "SKODA_BATT_CHG_I", "path": "Battery", "fmt": { "len": 16, "max": 511.9844, "min": -512, "div": 64, "sign": true, "unit": "amps" }, "name": "Battery charge current, motor electronics"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1169"}, "freq": 1,
   "signals": [
@@ -2318,7 +2318,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "116B"}, "freq": 1,
   "signals": [
-    {"id": "SKODA_BATT_PACK_V", "path": "Battery", "fmt": { "len": 16, "max": 2047.96875, "div": 32, "unit": "volts" }, "name": "Battery voltage, motor electronics", "suggestedMetric": "tractionBatteryVoltage"}
+    {"id": "SKODA_BATT_PACK_V", "path": "Battery", "fmt": { "len": 16, "max": 2047.9688, "div": 32, "unit": "volts" }, "name": "Battery voltage, motor electronics", "suggestedMetric": "tractionBatteryVoltage"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "116F"}, "freq": 5,
   "signals": [
@@ -3276,7 +3276,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1505"}, "freq": 1,
   "signals": [
-    {"id": "SKODA_DISCHG_I_MAX", "path": "Battery", "fmt": { "len": 16, "max": 2047.96875, "div": 32, "unit": "amps" }, "name": "Maximum discharge current"}
+    {"id": "SKODA_DISCHG_I_MAX", "path": "Battery", "fmt": { "len": 16, "max": 2047.9688, "div": 32, "unit": "amps" }, "name": "Maximum discharge current"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "pri": "17", "fcm1": true, "dbg": true, "cmd": {"22": "1507"}, "freq": 3600,
   "signals": [
@@ -3289,11 +3289,11 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "150A"}, "freq": 120,
   "signals": [
-    {"id": "SKODA_BATT_V_MAX", "path": "Battery", "fmt": { "len": 16, "max": 2047.96875, "div": 32, "unit": "volts" }, "name": "HV battery voltage, upper limit"}
+    {"id": "SKODA_BATT_V_MAX", "path": "Battery", "fmt": { "len": 16, "max": 2047.9688, "div": 32, "unit": "volts" }, "name": "HV battery voltage, upper limit"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "150B"}, "freq": 120,
   "signals": [
-    {"id": "SKODA_BATT_V_MIN", "path": "Battery", "fmt": { "len": 16, "max": 2047.96875, "div": 32, "unit": "volts" }, "name": "HV battery voltage, lower limit"}
+    {"id": "SKODA_BATT_V_MIN", "path": "Battery", "fmt": { "len": 16, "max": 2047.9688, "div": 32, "unit": "volts" }, "name": "HV battery voltage, lower limit"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1511"}, "freq": 5,
   "signals": [
@@ -3424,11 +3424,11 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1603"}, "freq": 1,
   "signals": [
-    {"id": "SKODA_COMPRESSOR_I", "path": "Climate", "fmt": { "len": 16, "max": 2047.96875, "div": 32, "unit": "amps" }, "name": "Compressor load current"}
+    {"id": "SKODA_COMPRESSOR_I", "path": "Climate", "fmt": { "len": 16, "max": 2047.9688, "div": 32, "unit": "amps" }, "name": "Compressor load current"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1607"}, "freq": 1,
   "signals": [
-    {"id": "SKODA_CHG_I_TARGET", "path": "Battery", "fmt": { "len": 16, "max": 1023.96875, "min": -1024, "div": 32, "sign": true, "unit": "amps" }, "name": "HV charge current target"}
+    {"id": "SKODA_CHG_I_TARGET", "path": "Battery", "fmt": { "len": 16, "max": 1023.9688, "min": -1024, "div": 32, "sign": true, "unit": "amps" }, "name": "HV charge current target"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1610"}, "freq": 0.25,
   "signals": [
@@ -4575,7 +4575,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "304E"}, "freq": 30,
   "signals": [
-    {"id": "SKODA_DPF_SOOT_MASS", "path": "Emissions", "fmt": { "len": 16, "max": 409.59375, "div": 160, "unit": "scalar" }, "name": "Particulate filter soot mass, grams"}
+    {"id": "SKODA_DPF_SOOT_MASS", "path": "Emissions", "fmt": { "len": 16, "max": 409.5938, "div": 160, "unit": "scalar" }, "name": "Particulate filter soot mass, grams"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3056"}, "freq": 30,
   "signals": [
@@ -4619,7 +4619,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3803"}, "freq": 30,
   "signals": [
-    {"id": "SKODA_TDI_DPF_RATE", "path": "Emissions", "fmt": { "len": 16, "max": 4.964772, "div": 13200, "unit": "scalar" }, "name": "Particulate filter loading rate, grams per mile"}
+    {"id": "SKODA_TDI_DPF_RATE", "path": "Emissions", "fmt": { "len": 16, "max": 4.9648, "div": 13200, "unit": "scalar" }, "name": "Particulate filter loading rate, grams per mile"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3804"}, "freq": 0.25,
   "signals": [
@@ -4635,11 +4635,11 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3822"}, "freq": 1,
   "signals": [
-    {"id": "SKODA_EOP_V2", "path": "Engine", "fmt": { "len": 16, "max": 157.5360576923, "div": 416, "unit": "psi" }, "name": "Engine oil pressure"}
+    {"id": "SKODA_EOP_V2", "path": "Engine", "fmt": { "len": 16, "max": 157.5361, "div": 416, "unit": "psi" }, "name": "Engine oil pressure"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3860"}, "freq": 1,
   "signals": [
-    {"id": "SKODA_BARO_V2", "path": "Engine", "fmt": { "len": 16, "max": 255.99609375, "div": 256, "unit": "kilopascal" }, "name": "Barometric pressure", "suggestedMetric": "barometricPressure"}
+    {"id": "SKODA_BARO_V2", "path": "Engine", "fmt": { "len": 16, "max": 255.9961, "div": 256, "unit": "kilopascal" }, "name": "Barometric pressure", "suggestedMetric": "barometricPressure"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "38BB"}, "freq": 5,
   "signals": [
@@ -4761,7 +4761,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3A4F"}, "freq": 30,
   "signals": [
-    {"id": "SKODA_TDI_DEF_AVG", "path": "Emissions", "fmt": { "len": 16, "max": 107.258592, "div": 611, "unit": "scalar" }, "name": "Mean diesel exhaust fluid use since refill, gallons per 1000 miles"}
+    {"id": "SKODA_TDI_DEF_AVG", "path": "Emissions", "fmt": { "len": 16, "max": 107.2586, "div": 611, "unit": "scalar" }, "name": "Mean diesel exhaust fluid use since refill, gallons per 1000 miles"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3A51"}, "freq": 5,
   "signals": [
@@ -5936,8 +5936,8 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "1110"}, "freq": 1,
   "signals": [
-    {"id": "SKODA_WORKING_HOURS",      "path": "Transmission", "fmt": { "len": 32, "blsb": true, "max": 23860.929,    "mul": 2, "div": 360000, "unit": "unknown" }, "name": "Working hours"},
-    {"id": "SKODA_PQ35_WORKING_HOURS", "path": "Transmission", "fmt": { "len": 32, "blsb": true, "max": 23860.929417, "mul": 2, "div": 360000, "unit": "unknown" }, "name": "Working hours"}
+    {"id": "SKODA_WORKING_HOURS",      "path": "Transmission", "fmt": { "len": 32, "blsb": true, "max": 23860.929,  "mul": 2, "div": 360000, "unit": "unknown" }, "name": "Working hours"},
+    {"id": "SKODA_PQ35_WORKING_HOURS", "path": "Transmission", "fmt": { "len": 32, "blsb": true, "max": 23860.9295, "mul": 2, "div": 360000, "unit": "unknown" }, "name": "Working hours"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "1111"}, "freq": 5,
   "signals": [
@@ -6884,11 +6884,11 @@
   ]},
 { "hdr": "7E5", "dbg": true, "cmd": {"22": "1E0F"}, "freq": 1,
   "signals": [
-    {"id": "SKODA_BMS_T_MIN",      "path": "Battery", "fmt": {           "len": 8,  "max": 155,        "min": -100,            "add": -100,               "unit": "celsius" }, "name": "HV battery temperature, minimum"},
-    {"id": "SKODA_BMS_T_MIN_V2",   "path": "Battery", "fmt": {           "len": 16, "max": 1023.984,                "div": 64,                            "unit": "celsius" }, "name": "HV battery temperature, minimum"},
-    {"id": "SKODA_HVBAT_T_MIN",    "path": "Battery", "fmt": {           "len": 16, "max": 511.984375, "min": -512, "div": 64,              "sign": true, "unit": "celsius" }, "name": "HV battery temperature, minimum"},
-    {"id": "SKODA_BMS_T_MIN_CELL", "path": "Battery", "fmt": {"bix": 8,  "len": 8,  "max": 255,                                                           "unit": "scalar"  }, "name": "HV battery temperature, minimum (cell #)"},
-    {"id": "SKODA_HVBAT_T_MIN_NO", "path": "Battery", "fmt": {"bix": 24, "len": 8,  "max": 255,                                                           "unit": "scalar"  }, "name": "HV battery coldest sensor"}
+    {"id": "SKODA_BMS_T_MIN",      "path": "Battery", "fmt": {           "len": 8,  "max": 155,      "min": -100,            "add": -100,               "unit": "celsius" }, "name": "HV battery temperature, minimum"},
+    {"id": "SKODA_BMS_T_MIN_V2",   "path": "Battery", "fmt": {           "len": 16, "max": 1023.984,              "div": 64,                            "unit": "celsius" }, "name": "HV battery temperature, minimum"},
+    {"id": "SKODA_HVBAT_T_MIN",    "path": "Battery", "fmt": {           "len": 16, "max": 511.9844, "min": -512, "div": 64,              "sign": true, "unit": "celsius" }, "name": "HV battery temperature, minimum"},
+    {"id": "SKODA_BMS_T_MIN_CELL", "path": "Battery", "fmt": {"bix": 8,  "len": 8,  "max": 255,                                                         "unit": "scalar"  }, "name": "HV battery temperature, minimum (cell #)"},
+    {"id": "SKODA_HVBAT_T_MIN_NO", "path": "Battery", "fmt": {"bix": 24, "len": 8,  "max": 255,                                                         "unit": "scalar"  }, "name": "HV battery coldest sensor"}
   ]},
 { "hdr": "7E5", "dbg": true, "cmd": {"22": "1E17"}, "freq": 5,
   "signals": [
@@ -8344,7 +8344,7 @@
   ]},
 { "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "74BB"}, "freq": 300,
   "signals": [
-    {"id": "SKODA_HV_INTERLOCK_DET_I", "path": "Battery", "fmt": { "len": 16, "max": 63.9990234375, "div": 1024, "unit": "milliamps" }, "name": "HV interlock detector current"}
+    {"id": "SKODA_HV_INTERLOCK_DET_I", "path": "Battery", "fmt": { "len": 16, "max": 63.9991, "div": 1024, "unit": "milliamps" }, "name": "HV interlock detector current"}
   ]},
 { "hdr": "7E5", "rax": "7ED", "din": "03", "dbg": true, "cmd": {"22": "80EC"}, "freq": 1,
   "signals": [
@@ -9037,12 +9037,12 @@
   ]},
 { "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "fcm1": true, "dbg": true, "cmd": {"22": "1E3D"}, "freq": 1,
   "signals": [
-    {"id": "SKODA_DC_BAT_CURRENT", "path": "Battery", "fmt": { "len": 32, "max": 1500,               "min": -42948172, "mul": -1, "div": 100, "add": 1500,  "unit": "amps" }, "name": "DC battery current"},
-    {"id": "SKODA_HVBAT_I_DC",     "path": "Battery", "fmt": { "len": 32, "max": 42948172.950000003, "min": -1500,                "div": 100, "add": -1500, "unit": "amps" }, "name": "Battery current, DC"}
+    {"id": "SKODA_DC_BAT_CURRENT", "path": "Battery", "fmt": { "len": 32, "max": 1500,        "min": -42948172, "mul": -1, "div": 100, "add": 1500,  "unit": "amps" }, "name": "DC battery current"},
+    {"id": "SKODA_HVBAT_I_DC",     "path": "Battery", "fmt": { "len": 32, "max": 42948172.95, "min": -1500,                "div": 100, "add": -1500, "unit": "amps" }, "name": "Battery current, DC"}
   ]},
 { "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "dbg": true, "cmd": {"22": "1E3E"}, "freq": 1,
   "signals": [
-    {"id": "SKODA_HVBAT_I_DC_2", "path": "Battery", "fmt": { "len": 32, "max": 42948172.950000003, "min": -1500, "div": 100, "add": -1500, "unit": "amps" }, "name": "Battery current, DC, second reading"}
+    {"id": "SKODA_HVBAT_I_DC_2", "path": "Battery", "fmt": { "len": 32, "max": 42948172.95, "min": -1500, "div": 100, "add": -1500, "unit": "amps" }, "name": "Battery current, DC, second reading"}
   ]},
 { "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "dbg": true, "cmd": {"22": "1E40"}, "freq": 1,
   "signals": [
@@ -9680,7 +9680,7 @@
   ]},
 { "hdr": "FC00", "rax": "FE00B9", "pri": "17", "tst": "B9", "dbg": true, "cmd": {"22": "465D"}, "freq": 1,
   "signals": [
-    {"id": "SKODA_DC_DC_V", "path": "Battery", "fmt": { "len": 16, "max": 127.998046875, "div": 512, "unit": "volts" }, "name": "DC-DC voltage"}
+    {"id": "SKODA_DC_DC_V", "path": "Battery", "fmt": { "len": 16, "max": 127.9981, "div": 512, "unit": "volts" }, "name": "DC-DC voltage"}
   ]}
 ]
 }
